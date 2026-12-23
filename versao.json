@@ -1,0 +1,11 @@
+{
+ "versao": "1.1",
+ "data": "2026-12-23",
+ "novidades": [
+  "Celular da prévia sempre em pé, com a tela do Instagram",
+  "Atualizações por dentro do painel, sem reinstalar"
+ ],
+ "pacote": "pacotes/pro-edit-1.1.gz",
+ "sha256": "b2e027850502c19444d8e94a015e299a76083cc81f59cf3c75a68945809be8e7",
+ "tamanho": 3275917
+}
